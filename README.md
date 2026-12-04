@@ -10,8 +10,8 @@ Busco minha primeira oportunidade profissional em TI, com interesse em suporte t
 
 ## 🎓 Formação e certificações
 
-- Análise e Desenvolvimento de Sistemas — Anhanguera (em andamento)
-- Formação em Hardware — Microcamp
+- Análise e Desenvolvimento de Sistemas — Anhanguera (conclusão prevista: julho de 2027)
+- Formação em Hardware — Microcamp (2019–2021)
 - Certificação intermediária em Auditoria e Arquitetura Computacionais — Anhanguera, 120 horas
 
 ## 💻 Tecnologias em estudo e prática
@@ -50,5 +50,9 @@ Os repositórios dos projetos serão publicados progressivamente, com documenta�
 - Conquistar minha primeira oportunidade na área de tecnologia.
 
 ---
+
+## 🔗 Conecte-se comigo
+
+- [LinkedIn — Walison Carvalho de Albuquerque](https://www.linkedin.com/in/walison-carvalho-de-albuquerque-91194224b/)
 
 Obrigado pela visita!
